@@ -4,4 +4,11 @@ Welcome to the BeatViewer wiki!
 
 For a detailed narration of the birth of the project, watch the [associated video](https://www.youtube.com/watch?v=qv1uJQW-Cpc) (in French, English subtitles are coming).
 
+**Content**
+
+- [Getting Started](Getting-Started)
+- [Beat Tracking](Beat-Tracking)
+- [Visuals](Visuals)
+- [Tools](Tools)
+
 [![](https://i.imgur.com/glOyPpE.gif)](https://i.imgur.com/t8pX7nu.mp4)
