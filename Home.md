@@ -11,4 +11,4 @@ For a detailed narration of the birth of the project, watch the [associated vide
 - [Visuals](Visuals)
 - [Tools](Tools)
 
-[![](https://i.imgur.com/glOyPpE.gif)](https://i.imgur.com/t8pX7nu.mp4)
+[![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/grid.gif)](https://github.com/ychalier/beatviewer/blob/main/examples/grid.mp4)

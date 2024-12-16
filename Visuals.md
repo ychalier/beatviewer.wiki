@@ -11,17 +11,9 @@ Possible handler names are [`beep`](#beep-on-beat), [`fireworks`](#fireworks), [
 - [Beep On Beat](#beep-on-beat)
 - [Warp](#warp)
 - [Pygame Visuals](#pygame-visuals)
-  - [Galaxy](#galaxy)
-  - [Rectangles](#rectangles)
-  - [Tunnel](#tunnel)
-  - [Waves](#waves)
 - [Socket](#socket)
 - [Web Visuals](#web-visuals)
-  - [Fireworks](#fireworks)
-  - [Fluid Simulation](#fluid-simulation)
 - [OBS script](#obs-script)
-  - [Blinking Slideshow](#blinking-slideshow)
-  - [Seek On Beat](#seek-on-beat)
 
 
 ## Beep On Beat
@@ -43,7 +35,7 @@ Argument | Default | Description
 
 Handler name: `warp`
 
-![](https://i.imgur.com/kYBPIQv.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/warp.gif)
 
 This visualisation synchronizes a video by warping time so that checkpoints in the video (visual beats) correspond to audio beats. The checkpoints can be set automatically using a preprocessing step (see [Directogram Computation](Tools#directogram-computation)), or manually (see [Video Annotator](Tools#video-annotator)). Once set, you simply must keep the video file and the accompanying JSON file in the same folder, and call *beatviewer*:
 
@@ -118,7 +110,7 @@ You may disable Pygame's support prompt by setting the environment variable `PYG
 
 Handler name: `galaxy`
 
-![](https://i.imgur.com/5Sw1QgU.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/galaxy.gif)
 
 This draws a number of dots, slowly coming towards the screen, that are pushed around when a beat occurs.
 
@@ -146,7 +138,7 @@ Argument | Default | Description
 
 Handler name: `rectangles`
 
-![](https://i.imgur.com/8Wz8dUR.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/rectangles.gif)
 
 This draws rectangles when beats occur, along with color changes.
 
@@ -171,7 +163,7 @@ Argument | Default | Description
 
 Handler name: `tunnel`
 
-![](https://i.imgur.com/ahCqhTJ.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/tunnel.gif)
 
 This draws a tunnel that comes closer to the screen in sync with the beat.
 
@@ -192,7 +184,7 @@ Argument | Default | Description
 
 Handler name: `waves`
 
-![](https://i.imgur.com/hE3i6mL.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/waves.gif)
 
 This draws waves propagating through ropes along with the occuring beats.
 
@@ -247,7 +239,7 @@ You could simply start *beatviewer* with the [`socket`](#socket) handler and ope
 
 Handler name: `fireworks`
 
-![](https://i.imgur.com/gOl3A9E.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/fireworks.gif)
 
 Each beat triggers a new firework, with a random color and a random number of branches.
 
@@ -262,7 +254,7 @@ Parameter | Default | Description
 
 Handler name: `fluid`
 
-![](https://i.imgur.com/5MqywTD.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/fluid.gif)
 
 Each beat adds smoke particules with a random velocity inside a [Eulerian fluid simulator](https://www.youtube.com/watch?v=iKAVRgIrUOU), adapted from the work of [Matthias Müller](https://matthias-research.github.io/pages/) for [Ten Minute Physics](https://matthias-research.github.io/pages/tenMinutePhysics/).
 
@@ -302,7 +294,7 @@ If you provide a source for the *Debugging Text Source* option, the provided Tex
 
 ### Blinking Slideshow
 
-![](https://i.imgur.com/bDo1dfp.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/blinking-slideshow.gif)
 
 Change the source path of an Image Source when a beat occurs and briefly toggle source visibility.
 
@@ -321,7 +313,7 @@ Dedicated assets must be prepared for this effect to work. You might want to loo
 
 ### Seek On Beat
 
-![](https://i.imgur.com/5mMtG71.gif)
+![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/seek-on-beat.gif)
 
 Automatically seeks within a media source when a beat occurs, causing a jump cut effect.
 
