@@ -10,5 +10,6 @@ For a detailed narration of the birth of the project, watch the [associated vide
 - [Beat Tracking](Beat-Tracking)
 - [Visuals](Visuals)
 - [Tools](Tools)
+- [Rendering](Rendering)
 
 [![](https://raw.githubusercontent.com/ychalier/beatviewer/refs/heads/main/examples/grid.gif)](https://github.com/ychalier/beatviewer/blob/main/examples/grid.mp4)
