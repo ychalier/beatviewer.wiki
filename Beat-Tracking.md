@@ -47,6 +47,7 @@ python -m beatviewer -f track.wav
 
 For now, only WAVE files are supported. The algorithm used is the same as for online tracking, an audio stream is simply emulated from the file. By default, tracking is not realtime, the tracker goes as fast as it can. You can use the `-t` flag to make it realtime, allowing for offline [visualizations](Visuals). Offline track analysis can then be performed by analyzing the [generated output](#output).
 
+You may want to set the `-w, --warmup` flag to run the tracker of the first seconds first in a preview mode to initialize buffers, before actually outputting anything. This improves quality at the beginning of the audio file.
 
 ## Recording
 

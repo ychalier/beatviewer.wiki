@@ -76,3 +76,4 @@ python -m beatviewer <Beat Tracking Args> <Handler Args>
 
 - For more details about **beat tracking** arguments, please refer to the [Beat Tracking](Beat-Tracking) wiki
 - For more details about **handler** arguments, please refer to the [Visuals](Visuals) and [Tools](Tools) wikis
+- Fore more details about the **rendering** utility, please refer the [Rendering](Rendering) wiki
